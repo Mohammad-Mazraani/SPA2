@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+storybook-static/
+
+# Test / coverage
+coverage/
+
+# Playwright / Vitest browser
+.playwright/
+playwright/.cache/
+
+# Editor / system
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Misc caches
+.turbo/
+.parcel-cache/
